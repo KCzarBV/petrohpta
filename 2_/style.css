@@ -1,0 +1,320 @@
+* {
+
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: 'Roboto', sans-serif;
+    margin: 0%;
+}
+
+h1 {
+    font-size: 3.5em;
+}
+
+h2 {
+    font-size: 2.5em;
+}
+
+h3 {
+    font-size: 2.0em;
+}
+
+p {
+    font-size: 1.3em;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    background-color: rgb(204, 209, 214);
+}
+
+header .logo {
+    margin: 0;
+    padding: 25px 30px;
+    font-weight: bold;
+
+}
+
+header .container {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header nav {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+header a {
+    padding: 5px 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+header a:hover {
+    color: blue;
+}
+
+
+
+/* AQUI TERMINA LO QUE SERIA LA PARTE MOBIlE*/
+
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 80vh;
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url(https://a21.com.mx/wp-content/uploads/2025/05/airbus-boeing-portada_0_0.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+/* EL HERO DONDE ESTA EL TITULO PRINCIPAL */
+
+
+
+#boeing .container {
+
+    text-align: center;
+    padding: 100px 12px;
+
+}
+
+#aviones-boeing {
+
+    background-color: rgb(0, 0, 0);
+
+}
+
+#aviones-boeing h2 {
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#aviones-boeing .container {
+    text-align: center;
+    padding: 50px 12px;
+}
+
+#aviones-boeing .carta {
+
+    padding: 50px;
+    margin: 20px;
+    border-radius: 15px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+#aviones-boeing .carta:first-child {
+
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url(https://c.files.bbci.co.uk/421F/production/_104072961_mediaitem104071630.jpg);
+}
+
+#aviones-boeing .carta:nth-child(2) {
+
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url(https://aircharterservice-globalcontent-live.cphostaccess.com/images/aircraft-guide-images/group/boeing-747-400-large_tcm36-3689.jpg);
+}
+
+#aviones-boeing .carta:nth-child(3) {
+
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url(https://static1.simpleflyingimages.com/wordpress/wp-content/uploads/2023/11/shutterstock_2190754707-1.jpg);
+
+}
+
+
+/* CD SUPERIOR DE BOEING "TERMINADO" FALTA TEXTO */
+
+
+#airbus .container {
+
+    text-align: center;
+    padding: 100px 12px;
+}
+
+#aviones-airbus {
+
+    background-color: rgb(0, 0, 0);
+}
+
+#aviones-airbus h2 {
+    color: white;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+
+}
+
+#aviones-airbus h3 {
+    color: white;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+
+}
+
+
+
+
+#aviones-airbus .container {
+    text-align: center;
+    padding: 50px 12px;
+}
+
+#aviones-airbus .carta {
+
+    padding: 50px;
+    margin: 20px;
+    border-radius: 15px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+
+}
+
+#aviones-airbus .carta:first-child {
+
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url(https://images.aircharterservice.com/global/aircraft-guide/group-charter/airbus-a320-1.jpg);
+
+}
+
+#aviones-airbus .carta:nth-child(2) {
+
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url(https://images.aircharterservice.com/global/aircraft-guide/group-charter/airbus-a330-300-1.jpg);
+
+}
+
+#aviones-airbus .carta:nth-child(3) {
+
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url(https://images.aircharterservice.com/global/aircraft-guide/group-charter/airbus-a380-1.jpg);
+
+}
+
+
+
+
+
+@media (min-width: 720px) {
+
+    header {
+        position: fixed;
+        width: 100%;
+    }
+
+    header .container {
+
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    header nav {
+
+        flex-direction: row;
+        padding-bottom: 0;
+
+
+    }
+
+
+
+
+    #boeing .container {
+
+        display: flex;
+
+    }
+
+    #boeing .textoboeing {
+
+        width: 50%;
+        text-align: justify;
+
+
+
+    }
+
+
+    #boeing .img-container {
+
+        background-image: url(https://impactnw.org/wp-content/uploads/2019/12/6130.png);
+
+        background-size: cover;
+        background-position: center center;
+        height: 300px;
+        width: 500px;
+
+    }
+
+
+    #aviones-boeing .cartasboeing {
+
+
+        display: flex;
+        justify-content: center;
+
+    }
+
+
+    #airbus .container {
+        display: flex;
+    }
+
+
+    #airbus .textoairbus {
+        width: 50%;
+        text-align: justify;
+    }
+
+
+
+
+    #airbus .img-container-airbus {
+
+        background-image: url(https://1000marcas.net/wp-content/uploads/2020/01/Airbus-Logo-2001.jpg);
+        background-size: cover;
+        background-position: center center;
+        height: 300px;
+        width: 500px;
+    }
+
+    #aviones-airbus .cartasairbus {
+
+
+        display: flex;
+        justify-content: center;
+
+    }
+
+
+
+
+
+}
